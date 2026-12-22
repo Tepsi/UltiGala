@@ -1,0 +1,8 @@
+# Ulti eredmények (személyes adat / generált kimenet)
+ulti-parti-tortenet-*.json
+ulti-parti-tortenet-*.json.txt
+ulti-gala-*.html
+
+# ideiglenes tesztkimenet
+test/_out.html
+test/*.png
